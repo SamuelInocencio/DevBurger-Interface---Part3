@@ -1,0 +1,19 @@
+import { CategoriesCarousel, OffersCarousel } from '../../components';
+import { Banner, Container } from './styles';
+
+export function Home() {
+  return (
+    <main>
+      <Banner>
+        <h1>Bem-vindo!</h1>
+      </Banner>
+      <Container>
+        <div>
+          <CategoriesCarousel />
+          <OffersCarousel />
+          <div>Carrossel Produtos</div>
+        </div>
+      </Container>
+    </main>
+  );
+}
